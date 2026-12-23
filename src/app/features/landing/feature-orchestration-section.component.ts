@@ -52,6 +52,41 @@ interface WorkflowStage {
     <nm-band sectionId="feature-2" [bordered]="true">
       <nm-container>
         <nm-grid [cols]="2" alignItems="start" gap="xl">
+          <nm-stack gap="lg">
+            <nm-text tone="primary" size="xs" weight="semibold" [mono]="true">
+              02 / ORCHESTRATION
+            </nm-text>
+
+            <h2 k-h2 class="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
+              Any model, any runtime, one state machine.
+            </h2>
+
+            <nm-stack gap="md">
+              <nm-row justify="between" alignItems="start" gap="md">
+                <nm-text size="sm" weight="semibold">Role-Based Routing</nm-text>
+                <nm-text tone="muted" size="sm" class="text-right">
+                  Different models per role without lock-in.
+                </nm-text>
+              </nm-row>
+              <hr k-separator />
+
+              <nm-row justify="between" alignItems="start" gap="md">
+                <nm-text size="sm" weight="semibold">Budget Reservations</nm-text>
+                <nm-text tone="muted" size="sm" class="text-right">
+                  Spend caps locked before execution begins.
+                </nm-text>
+              </nm-row>
+              <hr k-separator />
+
+              <nm-row justify="between" alignItems="start" gap="md">
+                <nm-text size="sm" weight="semibold">Local SQLite Authority</nm-text>
+                <nm-text tone="muted" size="sm" class="text-right">
+                  Rust Core at 127.0.0.1:6767 owns state.
+                </nm-text>
+              </nm-row>
+            </nm-stack>
+          </nm-stack>
+
           <nm-surface variant="muted" padding="md">
             <k-tabs [(value)]="activeTab">
               <k-tab-list>
@@ -105,41 +140,6 @@ interface WorkflowStage {
               </k-tab-content>
             </k-tabs>
           </nm-surface>
-
-          <nm-stack gap="lg">
-            <nm-text tone="primary" size="xs" weight="semibold" [mono]="true">
-              02 / ORCHESTRATION
-            </nm-text>
-
-            <h2 k-h2 class="text-2xl font-bold tracking-tight text-foreground sm:text-3xl">
-              Any model, any runtime, one state machine.
-            </h2>
-
-            <nm-stack gap="md">
-              <nm-row justify="between" alignItems="start" gap="md">
-                <nm-text size="sm" weight="semibold">Provider-Agnostic Routing</nm-text>
-                <nm-text tone="muted" size="sm" class="text-right">
-                  Assign different models per role without lock-in.
-                </nm-text>
-              </nm-row>
-              <hr k-separator />
-
-              <nm-row justify="between" alignItems="start" gap="md">
-                <nm-text size="sm" weight="semibold">Unified Runtime Adapters</nm-text>
-                <nm-text tone="muted" size="sm" class="text-right">
-                  Swap local CLIs and API workers behind one port.
-                </nm-text>
-              </nm-row>
-              <hr k-separator />
-
-              <nm-row justify="between" alignItems="start" gap="md">
-                <nm-text size="sm" weight="semibold">Explicit Approval Gates</nm-text>
-                <nm-text tone="muted" size="sm" class="text-right">
-                  Pause at Planning and Reviewing before changes land.
-                </nm-text>
-              </nm-row>
-            </nm-stack>
-          </nm-stack>
         </nm-grid>
       </nm-container>
     </nm-band>

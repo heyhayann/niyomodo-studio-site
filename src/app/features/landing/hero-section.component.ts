@@ -1,6 +1,7 @@
 import { ChangeDetectionStrategy, Component, ViewEncapsulation, inject } from '@angular/core';
 import { LucideArrowRight, LucideTerminal } from '@lucide/angular';
-import { KButtonDirective, KH1Directive, KToastService } from 'kobo-ui';
+import { KButtonDirective, KH1Directive } from 'kobo-ui';
+import { StudioActionsService } from '../../core/services/studio-actions.service';
 import { NmBand, NmContainer, NmIcon, NmRow, NmStack, NmText } from '../../shared';
 
 @Component({
@@ -55,19 +56,12 @@ import { NmBand, NmContainer, NmIcon, NmRow, NmStack, NmText } from '../../share
   encapsulation: ViewEncapsulation.None,
 })
 export class NmHeroSection {
-  private readonly toast = inject(KToastService);
+  private readonly studioActions = inject(StudioActionsService);
 
   protected readonly TerminalIcon = LucideTerminal;
   protected readonly ArrowRightIcon = LucideArrowRight;
 
   copyCloneCommand(): void {
-    const cmd = 'git clone https://github.com/heyhayann/niyomodo-studio.git';
-    navigator.clipboard?.writeText(cmd).catch(() => {});
-    this.toast.show({
-      title: 'Clone command copied',
-      description: cmd,
-      variant: 'default',
-      duration: 3000,
-    });
+    this.studioActions.copyCloneCommand();
   }
 }
