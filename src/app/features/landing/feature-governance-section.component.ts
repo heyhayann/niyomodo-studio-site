@@ -39,7 +39,7 @@ import {
         <nm-stack gap="lg" class="mx-auto max-w-2xl items-center text-center">
           <nm-icon-cluster [icons]="clusterIcons" />
 
-          <h2 k-h2 class="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
+          <h2 k-h2 class="border-b-0 pb-0 text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
             Give every agent the same rules.
           </h2>
 

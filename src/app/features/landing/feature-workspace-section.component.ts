@@ -29,7 +29,7 @@ import {
               01 / WORKSPACE
             </nm-text>
 
-            <h2 k-h2 class="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
+            <h2 k-h2 class="border-b-0 pb-0 text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
               Every AI tool keeps its own rules.
             </h2>
           </nm-stack>
