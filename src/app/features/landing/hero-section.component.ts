@@ -44,7 +44,7 @@ import {
   template: `
     <nm-band [bordered]="false" spacing="hero">
       <nm-container>
-        <nm-grid [cols]="2" align="center" gap="xl">
+        <nm-grid [cols]="2" alignItems="center" gap="xl">
           <nm-stack gap="lg">
             <nm-text tone="primary" size="xs" weight="semibold" [mono]="true">
               NIYOMODO BY HEYHAYANN

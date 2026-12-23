@@ -40,7 +40,7 @@ import {
             </h2>
           </nm-stack>
 
-          <nm-grid [cols]="3" align="start" gap="lg">
+          <nm-grid [cols]="3" alignItems="start" gap="lg">
             <nm-stack gap="md">
               <hr k-separator />
               <nm-row gap="xs">

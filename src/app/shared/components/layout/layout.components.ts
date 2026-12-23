@@ -136,7 +136,7 @@ export class NmStack {
 })
 export class NmRow {
   readonly justify = input<'start' | 'between' | 'end' | 'center'>('start');
-  readonly align = input<'start' | 'center' | 'end' | 'stretch'>('center');
+  readonly alignItems = input<'start' | 'center' | 'end' | 'stretch'>('center');
   readonly wrap = input<boolean>(false);
   readonly gap = input<'xs' | 'sm' | 'md' | 'lg'>('sm');
   readonly class = input<string>('');
@@ -151,11 +151,11 @@ export class NmRow {
             ? 'justify-center'
             : 'justify-start';
     const a =
-      this.align() === 'start'
+      this.alignItems() === 'start'
         ? 'items-start'
-        : this.align() === 'end'
+        : this.alignItems() === 'end'
           ? 'items-end'
-          : this.align() === 'stretch'
+          : this.alignItems() === 'stretch'
             ? 'items-stretch'
             : 'items-center';
     const g =
@@ -180,7 +180,7 @@ export class NmRow {
 })
 export class NmGrid {
   readonly cols = input<1 | 2 | 3>(3);
-  readonly align = input<'start' | 'center' | 'stretch'>('stretch');
+  readonly alignItems = input<'start' | 'center' | 'stretch'>('stretch');
   readonly gap = input<'sm' | 'md' | 'lg' | 'xl'>('lg');
   readonly class = input<string>('');
 
@@ -192,9 +192,9 @@ export class NmGrid {
           ? 'grid-cols-1 lg:grid-cols-2'
           : 'grid-cols-1 md:grid-cols-3';
     const a =
-      this.align() === 'start'
+      this.alignItems() === 'start'
         ? 'items-start'
-        : this.align() === 'center'
+        : this.alignItems() === 'center'
           ? 'items-center'
           : 'items-stretch';
     const g =

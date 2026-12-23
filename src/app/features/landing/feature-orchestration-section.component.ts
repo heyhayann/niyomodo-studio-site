@@ -51,7 +51,7 @@ interface WorkflowStage {
   template: `
     <nm-band sectionId="feature-2" [bordered]="true">
       <nm-container>
-        <nm-grid [cols]="2" align="start" gap="xl">
+        <nm-grid [cols]="2" alignItems="start" gap="xl">
           <nm-surface variant="muted" padding="md">
             <k-tabs [(value)]="activeTab">
               <k-tab-list>
@@ -116,7 +116,7 @@ interface WorkflowStage {
             </h2>
 
             <nm-stack gap="md">
-              <nm-row justify="between" align="start" gap="md">
+              <nm-row justify="between" alignItems="start" gap="md">
                 <nm-text size="sm" weight="semibold">Provider-Agnostic Routing</nm-text>
                 <nm-text tone="muted" size="sm" class="text-right">
                   Assign different models per role without lock-in.
@@ -124,7 +124,7 @@ interface WorkflowStage {
               </nm-row>
               <hr k-separator />
 
-              <nm-row justify="between" align="start" gap="md">
+              <nm-row justify="between" alignItems="start" gap="md">
                 <nm-text size="sm" weight="semibold">Unified Runtime Adapters</nm-text>
                 <nm-text tone="muted" size="sm" class="text-right">
                   Swap local CLIs and API workers behind one port.
@@ -132,7 +132,7 @@ interface WorkflowStage {
               </nm-row>
               <hr k-separator />
 
-              <nm-row justify="between" align="start" gap="md">
+              <nm-row justify="between" alignItems="start" gap="md">
                 <nm-text size="sm" weight="semibold">Explicit Approval Gates</nm-text>
                 <nm-text tone="muted" size="sm" class="text-right">
                   Pause at Planning and Reviewing before changes land.

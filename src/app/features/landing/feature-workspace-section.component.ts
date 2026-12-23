@@ -49,7 +49,7 @@ interface DecisionRow {
   template: `
     <nm-band sectionId="feature-1" [bordered]="true">
       <nm-container>
-        <nm-grid [cols]="2" align="start" gap="xl">
+        <nm-grid [cols]="2" alignItems="start" gap="xl">
           <nm-stack gap="lg">
             <nm-text tone="primary" size="xs" weight="semibold" [mono]="true">
               01 / WORKSPACE
@@ -60,7 +60,7 @@ interface DecisionRow {
             </h2>
 
             <nm-stack gap="md">
-              <nm-row justify="between" align="start" gap="md">
+              <nm-row justify="between" alignItems="start" gap="md">
                 <nm-text size="sm" weight="semibold">Project Constitutions</nm-text>
                 <nm-text tone="muted" size="sm" class="text-right">
                   Stack boundaries pinned at repository root.
@@ -68,7 +68,7 @@ interface DecisionRow {
               </nm-row>
               <hr k-separator />
 
-              <nm-row justify="between" align="start" gap="md">
+              <nm-row justify="between" alignItems="start" gap="md">
                 <nm-text size="sm" weight="semibold">Decision Log</nm-text>
                 <nm-text tone="muted" size="sm" class="text-right">
                   Conflicts surface instead of silent overrides.
@@ -76,7 +76,7 @@ interface DecisionRow {
               </nm-row>
               <hr k-separator />
 
-              <nm-row justify="between" align="start" gap="md">
+              <nm-row justify="between" alignItems="start" gap="md">
                 <nm-text size="sm" weight="semibold">Scoped Skills</nm-text>
                 <nm-text tone="muted" size="sm" class="text-right">
                   Markdown rules stored in .agents/skills/.
